@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "name": "TRASH CUSTOMS",
+  "mods": [
+    {
+      "id": "lighting-controller",
+      "name": "Lighting Controller",
+      "version": "0.4.9",
+      "description": "RGB lighting, underglow and custom strobes.",
+      "status": "coming-soon",
+      "downloadUrl": null
+    },
+    {
+      "id": "trash-comms",
+      "name": "TRASH COMMS",
+      "version": "0.0.1",
+      "description": "Open-mic proximity voice chat.",
+      "status": "coming-soon",
+      "downloadUrl": null
+    }
+  ]
+}
