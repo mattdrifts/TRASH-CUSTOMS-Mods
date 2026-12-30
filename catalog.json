@@ -1,3 +1,4 @@
+
 {
   "schemaVersion": 1,
   "name": "TRASH CUSTOMS",
@@ -6,9 +7,12 @@
       "id": "lighting-controller",
       "name": "Lighting Controller",
       "version": "0.4.9",
-      "description": "RGB lighting, underglow and custom strobes.",
-      "status": "coming-soon",
-      "downloadUrl": null
+      "description": "Custom RGB headlights, taillights, underglow, brightness and strobe patterns.",
+      "status": "available",
+      "downloadUrl": "https://github.com/mattdrifts/TRASH-CUSTOMS-Mods/releases/download/lighting/LightingController_v049.zip",
+      "sha256": "a25c7dac286d2a75dbd80c23710fee8944249fc5471f7a5ff2f64b0677d617e7",
+      "entryDll": "trashStrobes.dll",
+      "hotkey": "F4"
     },
     {
       "id": "trash-comms",
